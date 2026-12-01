@@ -1,21 +1,33 @@
-MIT License
+bili_music-tag 许可说明 / Licensing
+=======================================================================
+
+本仓库采用「按目录划分」的混合许可策略。根目录本文件不授予任何许可，
+仅作为索引；各目录的实际许可条款以其目录内的 LICENSE 文件为准。
+
+This repository uses a mixed licensing strategy split by directory. This
+top-level file grants no license itself; it is an index only. The actual
+terms for each directory are governed by the LICENSE file inside it.
+
+-----------------------------------------------------------------------
+
+  template/                     MIT License
+                                → template/LICENSE
+
+  Secondary Creation/           PolyForm Noncommercial License 1.0.0
+                                → Secondary Creation/LICENSE
+
+  二创包/                        CC BY-NC-SA 4.0
+                                → 二创包/LICENSE
+
+-----------------------------------------------------------------------
 
 Copyright (c) 2026 whalemiao
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+原作品《装作人的小孩》著作权归原作者 Utopia_乌托邦P 所有。
+The original work "装作人的小孩" is copyrighted by its author,
+Utopia_乌托邦P.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+各目录许可证全文 / Full texts:
+  https://github.com/whalemiao/bili_music-tag/blob/main/template/LICENSE
+  https://github.com/whalemiao/bili_music-tag/blob/main/Secondary%20Creation/LICENSE
+  https://github.com/whalemiao/bili_music-tag/blob/main/%E4%BA%8C%E5%88%9B%E5%8C%85/LICENSE
